@@ -9,7 +9,13 @@ An interactive project management dashboard developed to monitor portfolio perfo
 
 ## Dataset overview
 
-![Dataset overview: 30 projects, 1,500 tasks in the task master, 10,807 monthly task records, 150 milestones, 39 DAX measures and 8 visible model tables. Reporting period: January–December 2025.](assets/dataset-overview.png)
+![Dataset overview: 30 projects, 1,500 tasks in the task master, 10,807 monthly task records, 150 milestones, 39 DAX measures and 8 visible model tables. Reporting period: January–December 2025.]
+
+| Projects | Tasks | Monthly records |
+| :---: | :---: | :---: |
+| **30** | **1,500** | **10,807** |
+| **Milestones** | **DAX measures** | **Model tables** |
+| **150** | **39** | **8** |
 
 - **Master data:** projects, tasks, milestones and delay reasons.
 - **Monthly updates:** 12 Excel files from January through December 2025.
