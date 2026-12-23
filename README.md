@@ -87,9 +87,3 @@ These figures are static examples from the dataset with all projects and departm
 2. Open the included `.pbix` report in Power BI Desktop.
 3. Use the **Year-Month** slicer to change the reporting cutoff and explore the three report pages.
 4. If refreshing from the Excel source files, update the original source paths in Power BI's data source settings or Power Query, as necessary.
-
-## Attribution
-
-This is a guided learning and portfolio project based on a project management dashboard tutorial. I assembled and explored the data model, DAX measures, transformations and report visuals as part of learning Power BI.
-
-<!-- Add the original tutorial title, creator and URL, plus the dataset source and reuse terms, here before making the repository public. -->
