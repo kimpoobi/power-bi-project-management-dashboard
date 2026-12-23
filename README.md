@@ -1,6 +1,3 @@
-# power-bi-project-management-dashboard
-Interactive Power BI dashboard for project performance, task delays, risk assessment, resource utilization and timeline analysis using DAX and Power Query.
-
 # Project Management Analytics Dashboard | Power BI
 
 **Power BI · DAX · Power Query · Excel · Data Modeling · Business Intelligence**
@@ -60,13 +57,13 @@ An interactive project management dashboard developed to monitor portfolio perfo
 
 ### 1. Overdue and blocked tasks
 
-![April 2025: 103 overdue tasks and 24 blocked tasks. May 2025: 85 overdue tasks and 37 blocked tasks. Overdue tasks decreased by 18; blocked tasks increased by 13.](assets/task-status-comparison.png)
+![April 2025: 103 overdue tasks and 24 blocked tasks. May 2025: 85 overdue tasks and 37 blocked tasks. Overdue tasks decreased by 18; blocked tasks increased by 13.](images/Blocked_and_overdue_trend.png)
 
 Overdue tasks decreased from 103 to 85 (18 fewer) between April and May, while blocked tasks increased from 24 to 37 (13 more). This shows why both indicators should be tracked separately: fewer overdue tasks do not necessarily mean fewer blockers.
 
 ### 2. December reporting snapshot
 
-![At December 2025 month-end, 15 projects were active, 44 tasks were overdue, 25 were blocked and 16 were both overdue and blocked. Estimated effort was 70,456 hours and recorded actual effort was approximately 80,389 hours, a difference of about 9,933 hours.](assets/december-snapshot.png)
+![At December 2025 month-end, 15 projects were active, 44 tasks were overdue, 25 were blocked and 16 were both overdue and blocked. Estimated effort was 70,456 hours and recorded actual effort was approximately 80,389 hours, a difference of about 9,933 hours.](images/December_reporting_snapshot.png)
 
 - **Project health:** 15 active projects remained at the December reporting cutoff.
 - **Task risk:** 16 of the 44 overdue tasks were also blocked; overdue and blocked counts overlap and should not simply be added together.
